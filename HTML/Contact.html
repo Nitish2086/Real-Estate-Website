@@ -1,0 +1,77 @@
+<html>
+<head>
+  <title>Contact Us - Real Estate Website</title>
+  <link rel="stylesheet" type="text/css" href="/CSS/Home.css">
+  <style>
+    .contact-section {
+      width: 60%;
+      margin: 85px auto;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 55px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      animation: fadeIn 1.2s ease;
+    }
+    .contact-section h1 {
+      color: #000528;
+      margin-bottom: 25px;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+    .contact-form button {
+      padding: 20px 25px;
+      background: #000528;
+      color: white;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .contact-form button:hover {
+      background: white;
+      color: #000528;
+      border: 1px solid #000528;
+    }
+  </style>
+</head>
+<body>
+  <div class="all">
+    <div class="header">
+      <img src="/IMAGES/logo.png" alt="Logo" class="logo">
+      <div class="nav-center">
+        <a href="Home.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Contact.html">Contact</a>
+        <a href="Buy.html">Buy</a>
+        <a href="Sell.html">Sell</a>
+      </div>
+      <a href="Login.html" id="login">Login</a>
+    </div>
+
+    <div class="content">
+      <div class="contact-section">
+        <h1>Contact Us</h1>
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="modern-footer">
+      <div class="footer">
+        <p>&copy; 2025 Real Estate Website. All rights reserved.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
